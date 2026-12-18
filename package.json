@@ -1,0 +1,16 @@
+{
+  "name": "fpv-demolition-peer-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PeerJS signaling server for FPV Demolition multiplayer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "peer": "1.0.2"
+  }
+}
